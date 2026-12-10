@@ -1,0 +1,11 @@
+MA TRAN & DAC TA DE KIEM TRA TIEU HOC (LOP 1-5)
+
+1. Mo file vominhhoai-matran-dethi.html bang Chrome hoac Edge (bam dup chuot).
+2. Chon khoi, mon, tich cac bai / y yeu cau can dat, nhap so cau de lap ma tran.
+   Nut "Xem mau Ma tran & Dac ta" dung duoc ngay.
+
+LUU Y: Cac chuc nang sau CHI chay khi mo trang trong Claude (link trang, dang nhap tai khoan Claude):
+- Tao de thi bang AI, AI goi y yeu cau can dat / danh sach bai.
+- Nut tai file Word (.docx).
+Khi mo file tren may, du lieu nhap khong duoc luu sau khi dong trang.
+Nen gui link Claude cho thay co thay cho file de dung du chuc nang.
